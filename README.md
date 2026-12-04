@@ -6,34 +6,35 @@
 
 ---
 
-## 📌 이번주 문제 (Week 16)
+## 📌 이번주 문제 (Week 17)
 
-**주제: 이분탐색 + DFS / BFS (백준)**
+**주제: 유니온파인드 + 이분탐색 + 탐색**
 
 ### 기본 문제
+
+**유니온파인드**
+
+| # | 문제 | 출처 | 난이도 |
+|:-:|---|---|:-:|
+| 1 | [친구비 (16562)](https://www.acmicpc.net/problem/16562) | 백준 Gold 3 | 중 |
+| 2 | [공항 (10775)](https://www.acmicpc.net/problem/10775) | 백준 Gold 2 | 중상 |
 
 **이분탐색**
 
 | # | 문제 | 출처 | 난이도 |
 |:-:|---|---|:-:|
-| 1 | [수 찾기 (1920)](https://www.acmicpc.net/problem/1920) | 백준 Silver 4 | 하 |
-| 2 | [랜선 자르기 (1654)](https://www.acmicpc.net/problem/1654) | 백준 Silver 2 | 중하 |
-| 3 | [공유기 설치 (2110)](https://www.acmicpc.net/problem/2110) | 백준 Gold 4 | 중 |
+| 3 | [휴게소 세우기 (1477)](https://www.acmicpc.net/problem/1477) | 백준 Gold 4 | 중 |
+| 4 | [가장 긴 증가하는 부분 수열 2 (12015)](https://www.acmicpc.net/problem/12015) | 백준 Gold 2 | 중상 |
 
-**DFS / BFS**
-
-| # | 문제 | 출처 | 난이도 |
-|:-:|---|---|:-:|
-| 4 | [연구소 (14502)](https://www.acmicpc.net/problem/14502) | 백준 Gold 4 · 삼성 SW 역량테스트 기출 | 중 |
-| 5 | [벽 부수고 이동하기 (2206)](https://www.acmicpc.net/problem/2206) | 백준 Gold 3 | 중상 |
-
-> 💡 번호 순서대로 푸시면 난이도가 완만하게 올라갑니다.
-
-### 카카오 기출 🟣
+**탐색**
 
 | # | 문제 | 출처 | 난이도 |
 |:-:|---|---|:-:|
-| 1 | [징검다리 건너기](https://school.programmers.co.kr/learn/courses/30/lessons/64062) | 2019 KAKAO 겨울 인턴십 · 프로그래머스 Lv.3 | 중 |
+| 5 | [다리 만들기 (2146)](https://www.acmicpc.net/problem/2146) | 백준 Gold 3 | 중 |
+| 6 | [블록 이동하기 🟣](https://school.programmers.co.kr/learn/courses/30/lessons/60063) | 2020 KAKAO BLIND · 프로그래머스 Lv.3 | 중상 |
+
+> 💡 유형별로 번호 순서대로 푸시면 난이도가 완만하게 올라갑니다.
+> 🟣 표시는 카카오 기출입니다.
 
 ---
 

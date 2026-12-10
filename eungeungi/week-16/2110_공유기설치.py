@@ -10,10 +10,9 @@ left = 1
 right = arr[-1] - arr[0]
 
 while left <= right:
-    mid = (left + right) // 2
+    mid = (left + right) // 2 
 
-    sharing = [arr[0]]
-
+    sharing = [arr[0]] 
     for i in range(1, N):
         if arr[i] >= sharing[-1] + mid:
             sharing.append(arr[i])
@@ -21,6 +20,7 @@ while left <= right:
     if len(sharing) < C:
         right = mid - 1
     else:
-        left = mid + 1
+        left = mid + 1 
 
 print(right)
+

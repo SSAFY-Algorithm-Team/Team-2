@@ -46,6 +46,8 @@ sol3.
 만약 M이 더 크다면 그거보다 더 작은 199로 쪼갤 수 있다고 보기
 M이 더 작다면 그거보다 큰 201로 쪼갤 수 있다고 보기
 """
+import sys
+
 
 def find():
     left = 1
@@ -75,8 +77,9 @@ def find():
     return left
 
 
-N, M, L = map(int, input().split())
-tmp = list(map(int, input().split()))
+data = sys.stdin.read().split()
+N, M, L = int(data[0]), int(data[1]), int(data[2])
+tmp = list(map(int, data[3:3+N]))
 tmp.append(L)
 tmp.sort()
 
@@ -90,3 +93,10 @@ gap.sort()
 ans = find()
 
 print(ans)
+
+
+"""
+sys.stdin.read()          # "0 1 100\n"
+sys.stdin.read().split()  # ['0', '1', '100']
+data[3:3+0]               # data[3:3] → []
+"""

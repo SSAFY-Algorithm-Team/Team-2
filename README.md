@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 이번주 문제 (Week 17)
+## 📌 이번주 문제 (Week 18)
 
 **주제: 유니온파인드 + 이분탐색 + 탐색**
 
@@ -16,25 +16,26 @@
 
 | # | 문제 | 출처 | 난이도 |
 |:-:|---|---|:-:|
-| 1 | [친구비 (16562)](https://www.acmicpc.net/problem/16562) | 백준 Gold 3 | 중 |
-| 2 | [공항 (10775)](https://www.acmicpc.net/problem/10775) | 백준 Gold 2 | 중상 |
+| 1 | [거짓말 (1043)](https://www.acmicpc.net/problem/1043) | 백준 Gold 4 | 중 |
+| 2 | [표 병합 🟣](https://school.programmers.co.kr/learn/courses/30/lessons/150366) | 2023 KAKAO BLIND · 프로그래머스 Lv.3 | 중상 |
 
 **이분탐색**
 
 | # | 문제 | 출처 | 난이도 |
 |:-:|---|---|:-:|
-| 3 | [휴게소 세우기 (1477)](https://www.acmicpc.net/problem/1477) | 백준 Gold 4 | 중 |
-| 4 | [가장 긴 증가하는 부분 수열 2 (12015)](https://www.acmicpc.net/problem/12015) | 백준 Gold 2 | 중상 |
+| 3 | [구간 나누기 2 (13397)](https://www.acmicpc.net/problem/13397) | 백준 Gold 4 | 중 |
+| 4 | [중량제한 (1939)](https://www.acmicpc.net/problem/1939) | 백준 Gold 3 | 중상 |
 
 **탐색**
 
 | # | 문제 | 출처 | 난이도 |
 |:-:|---|---|:-:|
-| 5 | [다리 만들기 (2146)](https://www.acmicpc.net/problem/2146) | 백준 Gold 3 | 중 |
-| 6 | [블록 이동하기 🟣](https://school.programmers.co.kr/learn/courses/30/lessons/60063) | 2020 KAKAO BLIND · 프로그래머스 Lv.3 | 중상 |
+| 5 | [인구 이동 (16234)](https://www.acmicpc.net/problem/16234) | 백준 Gold 4 · 삼성 SW 역량테스트 기출 | 중 |
+| 6 | [게리맨더링 (17471)](https://www.acmicpc.net/problem/17471) | 백준 Gold 4 · 삼성 SW 역량테스트 기출 | 중 |
 
 > 💡 유형별로 번호 순서대로 푸시면 난이도가 완만하게 올라갑니다.
 > 🟣 표시는 카카오 기출입니다.
+> ⚠️ 인구 이동(16234)은 Python 3로 시간 초과가 날 수 있어요. PyPy3 제출을 권장합니다.
 
 ---
 

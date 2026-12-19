@@ -1,4 +1,4 @@
-# 진짜 징짜 어려움 !!
+# 수ㅟ움
 
 from collections import deque
 
@@ -10,7 +10,6 @@ board = [list(map(int,input().split())) for _ in range(N)]
 
 lst = [[0] * N for _ in range(N)]
 dist = [[0] * N for _ in range(N)] #각 격자별 거리??
-
 
 # 다리 별 고유번호 매기기
 
@@ -26,6 +25,7 @@ for i in range(N):
             queue = deque()
             queue.append((i,j))
             lst[i][j] = num
+ 
             while queue:
 
                 c_row, c_col = queue.popleft()
@@ -51,11 +51,16 @@ for i in range(N):
             dist[i][j] = 0
             q.append((i, j))
 
+# 대륙(1이상) -> 0(바다) --> 다리를 놓기 시작하는거
+# 0(바다) --> 대륙 --> 다리를 다 놓은거
+
 ans = float('inf')
 
 while q:
 
     c_row , c_col = q.popleft()
+
+    # 현재 보고 있는 격자
 
     for r, c in DIRECTION:
 
@@ -65,7 +70,7 @@ while q:
         if not (0<=n_row<N and 0<=n_col<N):
             continue
 
-        if lst[n_row][n_col] == 0:
+        if lst[n_row][n_col] == 0: # 대륙 -> 0   0 -> 0
 
             lst[n_row][n_col] = lst[c_row][c_col]
             dist[n_row][n_col] = dist[c_row][c_col] + 1

@@ -10,8 +10,8 @@ def solution(board):
         return (r, c), ((r, c+1) if d == 0 else (r+1, c))
 
     def free(r, c, d):    # 두 칸 모두 범위 안이고 빈칸인지 확인
-                          # False일 경우 이동할 수 없는 칸
-            
+                          # False일 경우 이동할 수 없는 칸            
+        
         for rr, cc in cells(r, c, d):
             if not (0 <= rr < n and 0 <= cc < n):
                 return False
@@ -32,7 +32,9 @@ def solution(board):
         # 상하좌우 이동 (방향 d는 그대로)
         for dr, dc in DIRECTION:
             nxt.append((r+dr, c+dc, d))
+
         # 회전
+        
         if d == 0:   # 가로 -> 세로
             if free(r-1, c, 0): nxt += [(r-1, c, 1), (r-1, c+1, 1)]
             if free(r+1, c, 0): nxt += [(r, c, 1), (r, c+1, 1)]
@@ -40,6 +42,7 @@ def solution(board):
         else:        # 세로 -> 가로
             if free(r, c-1, 1): nxt += [(r, c-1, 0), (r+1, c-1, 0)]
             if free(r, c+1, 1): nxt += [(r, c, 0), (r+1, c, 0)]
+        
         for s in nxt:
             if s not in visited and free(s[0],s[1],s[2]):
                 visited[s] = t + 1

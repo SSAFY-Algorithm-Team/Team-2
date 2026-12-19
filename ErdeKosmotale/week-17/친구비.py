@@ -20,6 +20,7 @@ def union(x,y):
     else:
         parent[y] = parent[x]
 
+
 N, M, K = map(int,input().split())
 
 cost_friends = list(map(int,input().split()))
@@ -34,6 +35,9 @@ for _ in range (M):
 
     union(v,w)
 
+
+
+
 for i in range(1,N+1):
 
     s = find(i)
@@ -44,6 +48,8 @@ for i in range(1,N+1):
 
     else:
         dict_friends[s] = min(dict_friends[s],cost_friends[s-1],cost_friends[i-1])
+
+# --> 집단 수만큼 원소가 있고, 각 집단의 가장 값싼 값이 value로 들어가 있음.
 
 all_cost = 0
 
